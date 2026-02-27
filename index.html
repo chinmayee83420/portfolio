@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinmayee Nayak - 3D Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Chinmayee Nayak</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#education" class="nav-link">Education</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#achievements" class="nav-link">Achievements</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Hi, I'm <span class="highlight">Chinmayee Nayak</span></h1>
+                <h3>Aspiring Software Developer & AI Enthusiast</h3>
+                <p>Motivated B.Tech student specializing in AI & ML with a passion for building intelligent and user-centric solutions.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-circle">
+                    <div class="profile-overlay">
+                        <i class="fas fa-code"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Career Objective</h3>
+                    <p>Motivated and detail-oriented B.Tech (CSE - AI & ML) student with a passion for building intelligent and user-centric solutions. Seeking opportunities to apply my technical skills in real-world projects, contribute to innovative teams, and grow as a software and AI professional.</p>
+                    
+                    <h3>Professional Summary</h3>
+                    <p>Enthusiastic second-year undergraduate with a strong foundation in Python and web technologies. Skilled in developing full-stack applications and exploring machine learning concepts. Experienced in working on real-world projects, hackathons, and internships. Quick learner with problem-solving abilities and a passion for continuous improvement.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">2+</div>
+                        <div class="stat-label">Years of Learning</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Months Internship</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Programming Languages</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Bachelor of Technology (B.Tech), CSE (AI & ML)</h3>
+                        <h4>Gandhi Institute of Engineering and Technology, Gunupur</h4>
+                        <p class="timeline-date">Present</p>
+                        <p>Specializing in Artificial Intelligence and Machine Learning with hands-on experience in Python, web development, and software engineering principles.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Higher Secondary Certificate (HSC)</h3>
+                        <h4>Buxi Jagabandhu Bidyadhar HS School, Bhubaneswar</h4>
+                        <p class="timeline-date">Completed</p>
+                        <p>Strong foundation in science and mathematics, preparing for technical studies.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Secondary School Certificate (SSC)</h3>
+                        <h4>Saraswati Sishu Vidyamandir, Manikhamb</h4>
+                        <p class="timeline-date">Completed</p>
+                        <p>Excellent academic performance and early exposure to computer science concepts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            
+            <!-- 3D Floating Skills Display -->
+            <div id="skills-3d-container" style="width: 100%; height: 400px; margin-bottom: 4rem;"></div>
+            
+            <!-- Traditional Skills Grid -->
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming & Web</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Python <span class="skill-percentage">80%</span></span>
+                            <div class="skill-bar">
+                                <div class="skill-progress python" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">HTML <span class="skill-percentage">90%</span></span>
+                            <div class="skill-bar">
+                                <div class="skill-progress html" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CSS <span class="skill-percentage">85%</span></span>
+                            <div class="skill-bar">
+                                <div class="skill-progress css" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript <span class="skill-percentage">75%</span></span>
+                            <div class="skill-bar">
+                                <div class="skill-progress js" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">C <span class="skill-percentage">70%</span></span>
+                            <div class="skill-bar">
+                                <div class="skill-progress c" data-width="70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Java <span class="skill-percentage">65%</span></span>
+                            <div class="skill-bar">
+                                <div class="skill-progress java" data-width="65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Database</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">SQL <span class="skill-percentage">80%</span></span>
+                            <div class="skill-bar">
+                                <div class="skill-progress sql" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">DBMS <span class="skill-percentage">75%</span></span>
+                            <div class="skill-bar">
+                                <div class="skill-progress dbms" data-width="75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Technologies</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Git <span class="skill-percentage">85%</span></span>
+                            <div class="skill-bar">
+                                <div class="skill-progress git" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">GitHub <span class="skill-percentage">85%</span></span>
+                            <div class="skill-bar">
+                                <div class="skill-progress github" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">VS Code <span class="skill-percentage">90%</span></span>
+                            <div class="skill-bar">
+                                <div class="skill-progress vscode" data-width="90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Core Concepts</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Machine Learning <span class="skill-percentage">70%</span></span>
+                            <div class="skill-bar">
+                                <div class="skill-progress ml" data-width="70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Problem Solving <span class="skill-percentage">85%</span></span>
+                            <div class="skill-bar">
+                                <div class="skill-progress problem-solving" data-width="85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <h3>Food Delivery Website</h3>
+                            <p>Full Stack Project</p>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Food Delivery Website</h3>
+                        <p class="project-type">Full Stack Project</p>
+                        <p class="project-desc">Built using MySQL, HTML, CSS, JavaScript, Node.js, React. Developed dynamic UI for menu browsing and order placement. Implemented backend logic and database connectivity. Designed efficient order management system.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <h3>Expense Tracker App</h3>
+                            <p>MERN Stack</p>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Expense Tracker App</h3>
+                        <p class="project-type">MERN Stack</p>
+                        <p class="project-desc">Developed a full-stack expense tracking system. Features include adding, managing, and analyzing expenses. Used MongoDB for secure data storage. Strengthened skills in React.js and backend integration.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="experience-card">
+                <div class="experience-header">
+                    <h3>Python & Web Development Intern</h3>
+                    <h4>Indoplus Pvt. Ltd., Bhubaneswar</h4>
+                    <p class="experience-duration">3 Months</p>
+                </div>
+                <div class="experience-content">
+                    <p>Worked on real-world projects using Python and web technologies. Gained hands-on experience in frontend and basic backend development. Improved debugging, coding, and project-building skills.</p>
+                    <ul class="experience-list">
+                        <li>Developed web applications using Python frameworks</li>
+                        <li>Gained experience in frontend development with HTML, CSS, and JavaScript</li>
+                        <li>Learned best practices for code organization and debugging</li>
+                        <li>Collaborated with team members on project development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title">Certifications & Achievements</h2>
+            <div class="achievements-grid">
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Cyber Security Workshop</h3>
+                        <p>Certified in Cyber Security and AI & Machine Learning Workshops</p>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Hackathon Participant</h3>
+                        <p>Hackathon Participant & Certificate Holder (demonstrated problem-solving and teamwork skills)</p>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>IIIT Bhubaneswar Bootcamp</h3>
+                        <p>IIIT Bhubaneswar Bootcamp Certificate Holder (hands-on technical training & industry exposure)</p>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Coding Competitions</h3>
+                        <p>Participated in coding competitions and earned recognition</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Bhubaneswar, India</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>chinmayeenn1@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+91 8342095243</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send Me a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Chinmayee Nayak. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
